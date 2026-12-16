@@ -6,6 +6,12 @@
   <title> Test d'Intrusion sur Applications Web</title>
   <link rel="stylesheet" href="../style.css" />
   <meta name="description" content="Pentest applicatif : reconnaissance, injection SQL, FTP mal configuré, reporting et remédiation." />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Test d'Intrusion sur Applications Web" />
+  <meta property="og:description" content="Pentest applicatif : reconnaissance, injection SQL, FTP mal configuré, reporting et remédiation." />
+  <meta property="og:url" content="https://joseline25.github.io/portfolio.github.io/projets/projet2.html" />
+  <meta property="og:image" content="https://joseline25.github.io/portfolio.github.io/assets/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
 </head>
 <body>
   <header class="site-header">
@@ -32,10 +38,19 @@
     <article class="card">
       <h2> Test d'Intrusion sur des Applications Web (Pentesting Applicatif)</h2>
       <p>
-        J'ai essayer d'identifier et exploiter des vulnérabilités applicatives courantes dans un environnement web.
+        J’ai essayé d'identifier et exploiter des vulnérabilités applicatives courantes dans un environnement web.
         En adoptant la posture d'un attaquant (en laboratoire contrôlé), j'ai mené un audit complet depuis la reconnaissance jusqu'à l'exfiltration.
       </p>
     </article>
+
+    <section class="brief" aria-label="En bref">
+      <h2>En bref</h2>
+      <dl><dt>Objectif</dt><dd>Auditer deux serveurs web en boîte grise, depuis une machine Kali, comme le ferait un attaquant.</dd></dl>
+      <dl><dt>Ce que j’ai fait</dt><dd>Reconnaissance (nmap, gobuster), exploitation d’une injection SQL avec sqlmap, accès FTP anonyme mal configuré, collecte des preuves.</dd></dl>
+      <dl><dt>Résultat</dt><dd>Rapport de pentest complet, correctif de login.php avec requêtes préparées et liste de remédiations.</dd></dl>
+      <dl><dt>Outils</dt><dd>nmap · gobuster · sqlmap · FTP</dd></dl>
+    </section>
+
 
     <section id="objectif" class="card">
       <h3>Objectif</h3>

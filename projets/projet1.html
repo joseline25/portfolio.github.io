@@ -6,6 +6,12 @@
   <title>Conception & Sécurisation d'une Infrastructure Réseau</title>
   <link rel="stylesheet" href="../style.css" />
   <meta name="description" content="Architecture réseau segmentée, pfSense, Wazuh SIEM, services web vulnérables pour exercices Red/Blue Team." />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Conception & Sécurisation d'une Infrastructure Réseau" />
+  <meta property="og:description" content="Architecture réseau segmentée, pfSense, Wazuh SIEM, services web vulnérables pour exercices Red/Blue Team." />
+  <meta property="og:url" content="https://joseline25.github.io/portfolio.github.io/projets/projet1.html" />
+  <meta property="og:image" content="https://joseline25.github.io/portfolio.github.io/assets/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
 </head>
 <body>
   <header class="site-header">
@@ -53,6 +59,15 @@
         tout en intégrant des outils de surveillance pour une détection proactive des menaces.
       </p>
     </article>
+
+    <section class="brief" aria-label="En bref">
+      <h2>En bref</h2>
+      <dl><dt>Objectif</dt><dd>Construire une infrastructure multi-zones derrière un pare-feu pfSense, pour héberger des services et simuler des incidents de façon réaliste.</dd></dl>
+      <dl><dt>Ce que j’ai fait</dt><dd>Segmentation en quatre zones (LAN, DMZ, serveurs web, journalisation), règles pfSense en refus par défaut, services volontairement vulnérables, SIEM Wazuh avec agents sur chaque machine.</dd></dl>
+      <dl><dt>Résultat</dt><dd>Un laboratoire contrôlé, avec tous les journaux centralisés dans Wazuh, qui sert de base aux projets de pentest et de réponse à incident.</dd></dl>
+      <dl><dt>Outils</dt><dd>pfSense · Wazuh · NGINX · Kali Linux</dd></dl>
+    </section>
+
 
     <section id="objectif" class="card">
       <h3>Objectif</h3>
