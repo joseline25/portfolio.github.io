@@ -6,6 +6,12 @@
   <title>Rétro-ingénierie & Analyse de Malware (pédagogique)</title>
   <link rel="stylesheet" href="../style.css" />
   <meta name="description" content="Analyse d'un binaire suspect : rétro-ingénierie, anti-analyse, injection mémoire (documentation sans binaries)." />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Rétro-ingénierie & Analyse de Malware (pédagogique)" />
+  <meta property="og:description" content="Analyse d'un binaire suspect : rétro-ingénierie, anti-analyse, injection mémoire (documentation sans binaries)." />
+  <meta property="og:url" content="https://joseline25.github.io/portfolio.github.io/projets/projet5.html" />
+  <meta property="og:image" content="https://joseline25.github.io/portfolio.github.io/assets/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
 </head>
 <body>
   <header class="site-header">
@@ -39,6 +45,15 @@
         Une seconde partie documente un cas d’injection mémoire (offuscation XOR → VirtualAlloc → déchiffrement → exécution).
       </p>
     </article>
+
+    <section class="brief" aria-label="En bref">
+      <h2>En bref</h2>
+      <dl><dt>Objectif</dt><dd>Comprendre un exécutable suspect à partir du binaire, dans une VM isolée.</dd></dl>
+      <dl><dt>Ce que j’ai fait</dt><dd>Analyse statique (IDA Pro, Ghidra) et dynamique (x64dbg, WinDbg), repérage de l’anti-débogage IsDebuggerPresent, étude d’une injection mémoire.</dd></dl>
+      <dl><dt>Résultat</dt><dd>Patch pédagogique qui neutralise la boucle infinie et l’anti-débogage, rapport d’analyse et fiche d’attaque en PDF.</dd></dl>
+      <dl><dt>Outils</dt><dd>Ghidra · IDA Pro · x64dbg · WinDbg</dd></dl>
+    </section>
+
 
     <section id="objectifs" class="card">
       <h3>Objectifs détaillés</h3>
