@@ -4,216 +4,196 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Joseline Youego — Consultante Digital Workplace, Cloud & Sécurité</title>
-  <link rel="stylesheet" href="style.css" />
   <meta name="description" content="Portfolio de Joseline Youego — Consultante technique Digital Workplace et Sécurité : Google Workspace, Google Cloud, IAM, audit, forensic et cryptographie." />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <a class="skip" href="#about">Aller au contenu</a>
+
   <header class="site-header">
     <div class="wrap header-inner">
       <div class="brand">
         <h1>Joseline Youego</h1>
         <p class="micro">Consultante Technique — Digital Workplace & Sécurité</p>
       </div>
-
       <nav class="header-nav" aria-label="Navigation principale">
         <a href="#about">À propos</a>
-        <a href="parcours.html">Parcours</a>
         <a href="#skills">Compétences</a>
         <a href="#projects">Projets</a>
+        <a href="parcours.html">Parcours</a>
         <a href="#challenges">Challenges</a>
         <a href="#contact" class="cta">Contact</a>
       </nav>
     </div>
-
-    <!-- decorative grid -->
-    <div class="grid-bg" aria-hidden="true"></div>
   </header>
 
   <main>
-    <!-- HERO -->
+    <!-- HAUT DE PAGE -->
     <section class="hero">
-      <div class="wrap hero-inner">
-        <div class="hero-left">
-          <h2 class="lead">Salut, je suis <span class="neon">Joseline</span></h2>
-          <p class="subtitle">Google Workspace & Google Cloud • IAM • Audit de sécurité • Forensic • Cryptographie appliquée</p>
-          <p class="hero-cta">
-            <a href="#projects" class="btn">Voir mes projets</a>
-            <a href="parcours.html" class="btn outline">Parcours en 3D</a>
-            <a href="cv_joseline_youego.pdf" class="btn outline" target="_blank">Télécharger CV</a>
-          </p>
-
-          <div class="hero-stats">
-            <div><strong>Google Cloud</strong><span>GCP, Workspace, Vertex AI</span></div>
-            <div><strong>IAM</strong><span>SSO, LDAP, Keycloak, CAA</span></div>
-            <div><strong>Audit</strong><span>Workspace, OpenSCAP, EBIOS RM</span></div>
-            <div><strong>Infra & Forensic</strong><span>pfSense, Wazuh, Volatility</span></div>
-            <div><strong>Cryptographie</strong><span>Recherche, PKI</span></div>
+      <div class="wrap">
+        <div class="hero-inner">
+          <div class="hero-left">
+            <p class="hello">Bonjour, je suis Joseline.</p>
+            <h2 class="lead">Consultante technique <em>Digital Workplace et Sécurité</em> chez Pyl.Tech, à Paris.</h2>
+            <p class="subtitle">Google Workspace et Google Cloud, gestion des identités, audit de sécurité, forensic et cryptographie appliquée.</p>
+            <p class="hero-cta">
+              <a href="#projects" class="btn">Voir mes projets</a>
+              <a href="cv_joseline_youego.pdf" class="btn outline" target="_blank" rel="noopener">Télécharger mon CV</a>
+            </p>
+          </div>
+          <div class="hero-right">
+            <div class="portrait">
+              <img src="assets/a_tof_pp.jpeg" alt="Portrait de Joseline Youego" />
+            </div>
           </div>
         </div>
 
-        <div class="hero-right">
-          <!-- framed portrait placeholder (use your photo) -->
-          <div class="portrait" role="img" aria-label="Portrait de Joseline">
-            <!-- If you have an image, replace background-image in CSS or put <img> here -->
-             <img src="assets/a_tof_pp.jpeg" alt="" />
-          </div>
+        <div class="hero-stats">
+          <div><strong>Google Cloud</strong><span>GCP, Workspace, Vertex AI</span></div>
+          <div><strong>IAM</strong><span>SSO, LDAP, Keycloak, CAA</span></div>
+          <div><strong>Audit</strong><span>Workspace, OpenSCAP, EBIOS RM</span></div>
+          <div><strong>Infra & Forensic</strong><span>pfSense, Wazuh, Volatility</span></div>
+          <div><strong>Cryptographie</strong><span>Recherche, PKI</span></div>
         </div>
       </div>
     </section>
 
     <div class="wrap">
-      <!-- ABOUT -->
-      <section id="about" class="card">
+      <!-- À PROPOS -->
+      <section id="about" class="sec">
         <h2>À propos</h2>
-        <p>
-          Consultante technique junior <strong>Digital Workplace et Sécurité</strong> chez <strong>Pyl.Tech</strong> (Paris) depuis mars 2026,
-          diplômée d’un Master en Ingénierie Informatique et d’un Mastère Spécialisé en Cybersécurité (Mines Nancy, de septembre 2024 à septembre 2025).
-          J’audite et sécurise des consoles <strong>Google Workspace</strong> (Accès Contextuel, Endpoint Verification), je pilote des migrations avec CloudM
-          et j’industrialise des applications sur <strong>Google Cloud</strong> avec Next.js, Nest.js et Vertex AI.
-          Certifiée Google Workspace Administrator, Associate Cloud Engineer, Generative AI Leader et CompTIA Security+.
-          Je suis aussi une <strong>développeuse polyvalente</strong>, à l’aise en <strong>scripting</strong> et en développement d’applications sécurisées.
-          Mes intérêts : <strong>investigation numérique</strong>, <strong>réponse à incident</strong>, <strong>cryptographie appliquée</strong>
-          et les moyens de <strong>protéger les données</strong> dans des environnements critiques.
-        </p>
-      </section>
-
-      <!-- SKILLS -->
-      <section id="skills" class="card split">
         <div>
-          <h2>Compétences</h2>
-
-          <h3>Domaines</h3>
-          <ul class="bullets">
-            <li>Sécurisation infra (pfSense/Cisco), segmentation (LAN / DMZ)</li>
-            <li>Audit & pentest applicatif (OWASP), tests d'intrusion infra</li>
-            <li>Investigation & forensic (Volatility, Autopsy, FTK)</li>
-            <li>SIEM & monitoring (Wazuh, ELK, Splunk) — alertes & corrélation</li>
-            <li>Cryptographie appliquée, protection des données</li>
-            <li>CI/CD sécurisée, conteneurs, automatisation </li>
-          </ul>
-        </div>
-
-        <div>
-          <h3>Outils & Langages</h3>
-          <ul class="skill-bars">
-            <li><span class="label">Python</span><span class="bar"><span class="fill" style="--val:92%"></span></span></li>
-            <li><span class="label">C </span><span class="bar"><span class="fill" style="--val:70%"></span></span></li>
-            <li><span class="label">JavaScript </span><span class="bar"><span class="fill" style="--val:78%"></span></span></li>
-            <li><span class="label">Volatility / Forensic</span><span class="bar"><span class="fill" style="--val:85%"></span></span></li>
-            <li><span class="label">SIEM</span><span class="bar"><span class="fill" style="--val:82%"></span></span></li>
-            <li><span class="label">CI/CD</span><span class="bar"><span class="fill" style="--val:80%"></span></span></li>
-          </ul>
+          <p>
+            Consultante technique junior <strong>Digital Workplace et Sécurité</strong> chez <strong>Pyl.Tech</strong> (Paris) depuis mars 2026,
+            diplômée d’un Master en Ingénierie Informatique et d’un Mastère Spécialisé en Cybersécurité (Mines Nancy, de septembre 2024 à septembre 2025).
+          </p>
+          <p>
+            J’audite et sécurise des consoles <strong>Google Workspace</strong> (Accès Contextuel, Endpoint Verification), je pilote des migrations avec CloudM
+            et j’industrialise des applications sur <strong>Google Cloud</strong> avec Next.js, Nest.js et Vertex AI.
+            Certifiée Google Workspace Administrator, Associate Cloud Engineer, Generative AI Leader et CompTIA Security+.
+          </p>
+          <p>
+            Je suis aussi une <strong>développeuse polyvalente</strong>, à l’aise en <strong>scripting</strong> et en développement d’applications sécurisées.
+            Mes intérêts : <strong>investigation numérique</strong>, <strong>réponse à incident</strong>, <strong>cryptographie appliquée</strong>
+            et les moyens de <strong>protéger les données</strong> dans des environnements critiques.
+          </p>
         </div>
       </section>
 
-      <!-- PROJECTS -->
-      <section id="projects" class="card">
+      <!-- COMPÉTENCES -->
+      <section id="skills" class="sec">
+        <h2>Compétences</h2>
+        <div class="cols">
+          <div>
+            <h3>Domaines</h3>
+            <ul class="bullets">
+              <li>Sécurisation infra (pfSense/Cisco), segmentation (LAN / DMZ)</li>
+              <li>Audit & pentest applicatif (OWASP), tests d'intrusion infra</li>
+              <li>Investigation & forensic (Volatility, Autopsy, FTK)</li>
+              <li>SIEM & monitoring (Wazuh, ELK, Splunk) — alertes & corrélation</li>
+              <li>Cryptographie appliquée, protection des données</li>
+              <li>CI/CD sécurisée, conteneurs, automatisation</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Langages</h3>
+            <p class="tags"><span>Python</span><span>C</span><span>JavaScript</span><span>Bash</span><span>Next.js</span><span>Nest.js</span></p>
+            <h3>Cloud & Workspace</h3>
+            <p class="tags"><span>Google Cloud</span><span>Google Workspace</span><span>Vertex AI</span><span>CloudM</span></p>
+            <h3>Sécurité</h3>
+            <p class="tags"><span>Wazuh</span><span>ELK</span><span>Splunk</span><span>Volatility</span><span>OpenSCAP</span><span>CI/CD</span></p>
+            <h3>Identités</h3>
+            <p class="tags"><span>Keycloak</span><span>OpenLDAP</span><span>Active Directory</span><span>Vault</span><span>Okta</span></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJETS -->
+      <section id="projects" class="sec">
         <h2>Projets sélectionnés</h2>
-
         <div class="projects-grid">
           <article class="project-card">
-            <h3><a href="projets/projet1.html">Conception & sécurisation d'une infrastructure réseau</a></h3>
-            <p>Segmentations LAN/DMZ, pfSense, installation et monitoring avec le SIEM Wazuh, services web.</p>
+            <h3><a href="projets/projet7.html">Laboratoire IAM — Provisioning automatique JML</a></h3>
+            <p>Mini SI d’entreprise avec annuaire OpenLDAP, application SaaS simulée (API REST) et moteur de provisioning Python automatisant le cycle Joiner / Mover / Leaver (RBAC, déprovisioning).</p>
+            <span class="k">IAM · OpenLDAP · Python</span>
           </article>
-
           <article class="project-card">
-            <h3><a href="projets/projet2.html">Pentest applicatif </a></h3>
-            <p>Reconnaissance, injection SQL contrôlée, FTP mal configuré, rapport & remédiations.</p>
+            <h3><a href="projets/projet6.html">Portail d’Accès Zero Trust (SecureCorp)</a></h3>
+            <p>Architecture Zero Trust complète : PKI interne avec Vault, SSO Keycloak, secrets dynamiques PostgreSQL et portail Python exposé via Nginx (Infrastructure as Code avec Vagrant).</p>
+            <span class="k">Zero Trust · Vault · Keycloak</span>
           </article>
-
+          <article class="project-card">
+            <h3><a href="projets/projet8.html">Audit de conformité automatisé avec analyse EBIOS RM</a></h3>
+            <p>Audit OpenSCAP d’un serveur Ubuntu, vulnérabilités formalisées en fiches de risques EBIOS RM, script de hardening Bash et rescan de conformité pour démontrer l’efficacité des mesures.</p>
+            <span class="k">Audit · OpenSCAP · EBIOS RM</span>
+          </article>
+          <article class="project-card">
+            <h3><a href="projets/projet1.html">Conception et sécurisation d’une infrastructure réseau</a></h3>
+            <p>Segmentation LAN/DMZ, pfSense, installation et monitoring avec le SIEM Wazuh, services web.</p>
+            <span class="k">Réseau · pfSense · Wazuh</span>
+          </article>
+          <article class="project-card">
+            <h3><a href="projets/projet2.html">Pentest applicatif</a></h3>
+            <p>Reconnaissance, injection SQL contrôlée, FTP mal configuré, rapport et remédiations.</p>
+            <span class="k">Pentest · OWASP</span>
+          </article>
           <article class="project-card">
             <h3><a href="projets/projet3.html">Pentest système (Windows)</a></h3>
             <p>Exploitation de failles système, post-exploitation, persistance et recommandations.</p>
+            <span class="k">Pentest · Metasploit</span>
           </article>
-
           <article class="project-card">
-            <h3><a href="projets/projet4.html">Réponse à incident & Forensic</a></h3>
-            <p>Détection , dumps mémoire Volatility, remédiations et reporting.</p>
+            <h3><a href="projets/projet4.html">Réponse à incident et forensic</a></h3>
+            <p>Détection, dumps mémoire Volatility, remédiations et reporting.</p>
+            <span class="k">Forensic · Volatility</span>
           </article>
-
           <article class="project-card">
-            <h3><a href="projets/projet5.html">Rétro-ingénierie d’un Programme Suspect (Analyse de Malware)</a></h3>
-            <p>Analyse statique et dynamique, décompilation, application de patch.</p>
+            <h3><a href="projets/projet5.html">Rétro-ingénierie d’un programme suspect</a></h3>
+            <p>Analyse de malware statique et dynamique, décompilation, application de patch.</p>
+            <span class="k">Reverse · Ghidra</span>
           </article>
-
-          <article class="project-card">
-  <h3>
-    <a href="projets/projet6.html">
-      Portail d’Accès Zero Trust (SecureCorp)
-    </a>
-  </h3>
-  <p>
-    Conception d’une architecture Zero Trust complète : PKI interne avec Vault,
-    SSO Keycloak, secrets dynamiques PostgreSQL et portail Python exposé via
-    Nginx (Infrastructure as Code avec Vagrant).
-  </p>
-
- 
-</article>
-
-<article class="project-card">
-  <h3>
-    <a href="projets/projet7.html">
-      Laboratoire IAM — Provisioning automatique JML
-    </a>
-  </h3>
-  <p>
-    Mise en place d’un mini SI d’entreprise avec annuaire OpenLDAP, application SaaS simulée (API REST)
-    et moteur de provisioning Python automatisant le cycle Joiner / Mover / Leaver (RBAC, déprovisioning).
-  </p>
-</article>
-
-<article class="project-card">
-  <h3>
-    <a href="projets/projet8.html">
-      Audit de conformité automatisé avec analyse EBIOS RM
-    </a>
-  </h3>
-  <p>
-    Audit OpenSCAP d’un serveur Ubuntu, formalisation de vulnérabilités en fiches de risques EBIOS RM,
-    script de hardening Bash et rescan de conformité pour démontrer l’efficacité des mesures.
-  </p>
-</article>
-
-
-
         </div>
       </section>
+    </div>
 
-      <!-- CHALLENGES -->
-      <section id="challenges" class="card">
-        <h2>Challenges & Lab</h2>
-        <p>Write-ups (Root-Me / HackTheBox) : forensic, reverse, web & crypto. <a href="#contact">Me contacter</a> pour accès aux write-ups privés.</p>
-      
-        <div class="projects-grid">
-          <article class="project-card">
-            <h3><a href="challenges/forensic.html">Root me - Forensic - Analyse de logs</a></h3>
-            <p>Analyse de logs et investigation numérique</p>
-          </article>
-
-
+    <!-- PARCOURS 3D -->
+    <section class="feature" aria-label="Parcours en 3D">
+      <div class="wrap">
+        <div>
+          <h2>De Ngaoundéré à Paris, mon parcours en 3D</h2>
+          <p>Postes, diplômes et certifications posés sur une frise en relief, de 2013 à aujourd’hui. On la fait tourner, on clique sur chaque étape.</p>
         </div>
-      
-      
+        <a href="parcours.html" class="btn">Explorer le parcours</a>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <!-- CHALLENGES -->
+      <section id="challenges" class="sec">
+        <h2>Challenges & lab</h2>
+        <div>
+          <p>Write-ups (Root-Me / HackTheBox) : forensic, reverse, web et crypto. <a href="#contact">Me contacter</a> pour accéder aux write-ups privés.</p>
+          <div class="projects-grid" style="margin-top:1.2rem">
+            <article class="project-card">
+              <h3><a href="challenges/forensic.html">Root-Me — Forensic — Analyse de logs</a></h3>
+              <p>Analyse de logs et investigation numérique.</p>
+            </article>
+          </div>
+        </div>
       </section>
 
       <!-- CONTACT -->
-      <section id="contact" class="card contact-card">
-        <div class="contact-left">
-          <h2>Contact & Ressources</h2>
-          <p>Téléphone : <strong>+33 (0)7 51 37 74 13</strong><br/>
-             Email : <a href="mailto:youjoseline@gmail.com">youjoseline@gmail.com</a></p>
-          <p>
-            <a class="link" href="cv_joseline_youego.pdf" target="_blank">Télécharger CV (PDF)</a> —
-            <a class="link" href="lettre_motivation_joseline_youego.pdf" target="_blank">Lettre de motivation</a>
-
-
+      <section id="contact" class="sec">
+        <h2>Contact</h2>
+        <div>
+          <a class="contact-mail" href="mailto:youjoseline@gmail.com">youjoseline@gmail.com</a>
+          <p>Téléphone : <strong>+33 (0)7 51 37 74 13</strong> · Paris, mobilité France et international</p>
+          <p class="contact-links">
+            <a href="https://www.linkedin.com/in/joseline-youego-ab8a8a130/" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://github.com/joseline25" target="_blank" rel="noopener">GitHub</a>
+            <a href="cv_joseline_youego.pdf" target="_blank" rel="noopener">CV (PDF)</a>
+            <a href="lettre_motivation_joseline_youego.pdf" target="_blank" rel="noopener">Lettre de motivation</a>
           </p>
-        </div>
-
-        <div class="contact-right">
-          <a class="social" href="https://www.linkedin.com/in/joseline-youego-ab8a8a130/" target="_blank">LinkedIn</a>
-          <a class="social" href="https://github.com/joseline25" target="_blank">GitHub</a>
         </div>
       </section>
     </div>
@@ -221,11 +201,9 @@
 
   <footer class="site-footer">
     <div class="wrap">
-      <p>© 2026 Joseline Youego — Consultante Digital Workplace & Sécurité</p>
+      <p>© 2026 Joseline Youego</p>
+      <p>Consultante Digital Workplace & Sécurité</p>
     </div>
   </footer>
-
-  <!-- Small accessibility helper -->
-  <a class="skip" href="#about">Aller à la section À propos</a>
 </body>
 </html>

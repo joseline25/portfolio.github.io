@@ -7,13 +7,13 @@
 <meta name="claude:search" content="Visualisation 3D interactive d'un parcours professionnel, de 2013 à 2026. Les postes, les diplômes et les certifications sont des blocs et des cristaux posés sur une frise du temps en relief, qu'on fait tourner et zoomer ; un clic ouvre le détail de chaque étape. Une sorte de CV en 3D, de ligne du temps de carrière ou de portfolio interactif.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--bg:#0a2540;--deep:#061a2e;--ink:#fff;--mute:#b4c8dc;--sky:#8fd3ff;--pink:#ff5c8a;--line:#24507a}
+:root{color-scheme:light;--bg:#ffffff;--deep:#f4f6f5;--ink:#14161a;--mute:#545b63;--sky:#0b5d63;--pink:#b7791f;--line:#d9dedd;--soft:#e3efee}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
 .band{padding-block:clamp(24px,3.5vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
-h1,h2{font-weight:300;line-height:1.05;margin:0}
+h1,h2{font-family:"Libre Caslon Text",Georgia,serif;font-weight:400;line-height:1.1;margin:0}
 button{font:inherit;color:inherit}
 button:focus-visible{outline:2px solid var(--sky);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
@@ -43,21 +43,21 @@ header p{margin:10px 0 0;color:var(--mute);max-width:60ch}
 #c.drag{cursor:grabbing}
 #labels{position:absolute;inset:0;pointer-events:none}
 .lb{position:absolute;left:0;top:0;white-space:nowrap;font-size:13px;color:var(--mute);will-change:transform}
-.lb.org{font-size:14px;font-weight:700;color:var(--ink);text-shadow:0 1px 3px #061a2e}
+.lb.org{font-size:14px;font-weight:700;color:var(--ink);text-shadow:0 0 3px #fff,0 0 3px #fff}
 .lb.org.on{color:var(--sky)}
 .lb.lane{font-size:13px;font-weight:600;color:var(--sky)}
 .lb.lane.p{color:var(--pink)}
-.lb.lane.w{color:#fff}
-.lb.cty{font-size:22px;font-weight:300;color:#fff;opacity:.9}
+.lb.lane.w{color:var(--ink)}
+.lb.cty{font-family:"Libre Caslon Text",Georgia,serif;font-size:22px;color:var(--ink)}
 .lb.gap{font-size:13px;color:var(--pink);font-weight:600}
-#tip{position:absolute;left:0;top:0;padding:6px 10px;border-radius:8px;background:#fff;color:#0a2540;font-size:13px;font-weight:600;pointer-events:none;display:none;white-space:nowrap}
+#tip{position:absolute;left:0;top:0;padding:6px 10px;border-radius:8px;background:var(--ink);color:#fff;font-size:13px;font-weight:600;pointer-events:none;display:none;white-space:nowrap}
 .bar{position:absolute;left:16px;right:16px;bottom:14px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;pointer-events:none}
-.bar button{pointer-events:auto;min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:#0a2540;cursor:pointer;font-weight:600}
+.bar button{pointer-events:auto;min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--ink);background:#fff;cursor:pointer;font-weight:600}
 .bar button:hover{border-color:var(--sky)}
 .bar span{font-size:13px;color:var(--mute)}
 #card{border-left:1px solid var(--line);padding:24px 24px 28px;overflow:auto;max-height:min(74vh,760px)}
 #card .k{font-size:13px;font-weight:600;color:var(--sky);margin:0 0 6px}
-#card .k.p{color:var(--pink)}#card .k.w{color:#fff}
+#card .k.p{color:var(--pink)}#card .k.w{color:var(--ink)}
 #card h2{font-size:26px;font-weight:400;line-height:1.15}
 #card .o{margin:10px 0 0;font-weight:600}
 #card .d{margin:2px 0 0;color:var(--mute)}
@@ -65,7 +65,7 @@ header p{margin:10px 0 0;color:var(--mute);max-width:60ch}
 #card li{margin:0 0 10px}
 #card li::marker{color:var(--pink)}
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
-.tags span{font-size:13px;padding:3px 10px;border-radius:12px;background:#12385c;color:var(--sky)}
+.tags span{font-size:13px;padding:3px 10px;border-radius:12px;background:var(--soft);color:var(--sky)}
 @media(max-width:860px){#stage{grid-template-columns:minmax(0,1fr)}#view{height:62vh;min-height:380px}#card{border-left:0;border-top:1px solid var(--line);max-height:none}.lb.yo{display:none}.bar span{display:none}}
 </style>
 <section id="stage" aria-label="Parcours en 3D">
@@ -80,7 +80,7 @@ header p{margin:10px 0 0;color:var(--mute);max-width:60ch}
 
 <style>
 .figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:24px;border-bottom:1px solid var(--line)}
-.figs b{display:block;font-size:clamp(36px,4.5vw,48px);font-weight:300;line-height:1.05}
+.figs b{display:block;font-family:"Libre Caslon Text",Georgia,serif;font-size:clamp(32px,4vw,44px);font-weight:400;line-height:1.05}
 .figs b.s{color:var(--sky)}.figs b.p{color:var(--pink)}
 .figs span{color:var(--mute)}
 </style>
@@ -97,8 +97,8 @@ header p{margin:10px 0 0;color:var(--mute);max-width:60ch}
 .grp h3{margin:10px 0 0;font-size:16px;font-weight:600}
 .grp.e h3{color:var(--sky)}.grp.c h3{color:var(--pink)}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
-.chips button{min-height:44px;padding:6px 14px;border-radius:12px;border:1px solid var(--line);background:#0d2d4d;text-align:left;cursor:pointer;line-height:1.3}
-.chips button:hover,.chips button[aria-pressed=true]{border-color:var(--sky);background:#12385c}
+.chips button{min-height:44px;padding:6px 14px;border-radius:12px;border:1px solid var(--line);background:#fff;text-align:left;cursor:pointer;line-height:1.3}
+.chips button:hover,.chips button[aria-pressed=true]{border-color:var(--sky);background:var(--soft)}
 .grp.c .chips button[aria-pressed=true]{border-color:var(--pink)}
 .chips small{display:block;font-size:13px;color:var(--mute)}
 @media(max-width:600px){.grp{grid-template-columns:minmax(0,1fr)}}
@@ -170,9 +170,9 @@ else{
 const X=y=>(y-2020.3)*2;
 const R=new THREE.WebGLRenderer({canvas:cv,antialias:true});
 R.setPixelRatio(Math.min(devicePixelRatio,2));
-const S=new THREE.Scene();S.background=new THREE.Color('#061a2e');S.fog=new THREE.Fog('#061a2e',60,150);
+const S=new THREE.Scene();S.background=new THREE.Color('#f4f6f5');S.fog=new THREE.Fog('#f4f6f5',60,150);
 const C=new THREE.PerspectiveCamera(40,1,.1,200);
-S.add(new THREE.HemisphereLight('#d6f0ff','#0a2540',.9));
+S.add(new THREE.HemisphereLight('#ffffff','#b8c6c3',.95));
 const dl=new THREE.DirectionalLight('#ffffff',.8);dl.position.set(-10,18,12);S.add(dl);
 
 const mat=(c,o={})=>new THREE.MeshStandardMaterial({color:c,roughness:.6,metalness:.05,...o});
@@ -181,12 +181,12 @@ function edges(mesh,col,op){const l=new THREE.LineSegments(new THREE.EdgesGeomet
 
 // deux plateaux : Cameroun puis France
 const G0=2024.47,G1=2024.62,A=2012.4,B=2028.1;
-edges(box(X(G0)-X(A),.5,10.5,mat('#15426b'),(X(A)+X(G0))/2,-.25,0),'#8fd3ff',.35);
-edges(box(X(B)-X(G1),.5,10.5,mat('#1f5a8c'),(X(G1)+X(B))/2,-.25,0),'#8fd3ff',.35);
+edges(box(X(G0)-X(A),.5,10.5,mat('#dfe9e7'),(X(A)+X(G0))/2,-.25,0),'#0b5d63',.3);
+edges(box(X(B)-X(G1),.5,10.5,mat('#c6ddd9'),(X(G1)+X(B))/2,-.25,0),'#0b5d63',.3);
 // graduations annuelles
 const yr=[];for(let y=2013;y<=2027;y++){if(y===2024)continue;yr.push(X(y),.01,-5.2,X(y),.01,5.2)}
 const gy=new THREE.BufferGeometry();gy.setAttribute('position',new THREE.Float32BufferAttribute(yr,3));
-S.add(new THREE.LineSegments(gy,new THREE.LineBasicMaterial({color:'#3b75a8',transparent:true,opacity:.45})));
+S.add(new THREE.LineSegments(gy,new THREE.LineBasicMaterial({color:'#8aa6a2',transparent:true,opacity:.5})));
 
 const LB=[];
 function label(txt,cls,x,y,z,anchor){const e=h('div','lb '+cls,txt);labels.append(e);LB.push({e,p:new THREE.Vector3(x,y,z),a:anchor||'c'});return e}
@@ -197,28 +197,28 @@ label('Formation','lane w',X(2020),.1,3);label('Expériences','lane',X(2014.6),.
 
 const PICK=[],OBJ={},ORG={};
 EXP.forEach((it,i)=>{
-  const w=Math.max(.5,X(it.e)-X(it.s)),hh=.9+i*.6,m=mat('#8fd3ff',{emissive:'#8fd3ff',emissiveIntensity:0});
+  const w=Math.max(.5,X(it.e)-X(it.s)),hh=.9+i*.6,m=mat('#0b5d63',{emissive:'#0b5d63',emissiveIntensity:0});
   const b=box(w,hh,1.6,m,(X(it.s)+X(it.e))/2,hh/2,0);b.userData.id=it.id;PICK.push(b);OBJ[it.id]=b;edges(b,'#ffffff',.5);
   it.top=new THREE.Vector3(b.position.x,hh+.08,0);
   ORG[it.id]=label(it.lab,'org',b.position.x,hh+.35,0);
 });
 EDU.forEach(it=>{
-  const w=X(it.e)-X(it.s),m=mat('#ffffff',{emissive:'#ffffff',emissiveIntensity:0,transparent:true,opacity:.92});
+  const w=X(it.e)-X(it.s),m=mat('#3a4048',{emissive:'#3a4048',emissiveIntensity:0});
   const b=box(w,.5,1.4,m,(X(it.s)+X(it.e))/2,.25,3);b.userData.id=it.id;PICK.push(b);OBJ[it.id]=b;
   it.top=new THREE.Vector3(b.position.x,.58,3);
   ORG[it.id]=label(it.lab,'org',b.position.x,.85,3);
 });
 CERT.filter(c=>c.at).forEach((it,i)=>{
   const y=3.3+(i%2)*.8,g=new THREE.OctahedronGeometry(.42);
-  const m=it.plan?new THREE.MeshBasicMaterial({color:'#ff5c8a',wireframe:true}):mat('#ff5c8a',{emissive:'#ff5c8a',emissiveIntensity:.2,roughness:.3});
+  const m=it.plan?new THREE.MeshBasicMaterial({color:'#b7791f',wireframe:true}):mat('#b7791f',{emissive:'#b7791f',emissiveIntensity:.2,roughness:.3});
   const o=new THREE.Mesh(g,m);o.position.set(X(it.at),y,-3.2);o.userData.id=it.id;S.add(o);PICK.push(o);OBJ[it.id]=o;
-  const st=box(.05,y,.05,new THREE.MeshBasicMaterial({color:'#ff5c8a',transparent:true,opacity:.5}),X(it.at),y/2,-3.2);
+  const st=box(.05,y,.05,new THREE.MeshBasicMaterial({color:'#b7791f',transparent:true,opacity:.5}),X(it.at),y/2,-3.2);
 });
 // le fil du parcours, dans l'ordre chronologique
 const chain=['ngd','uy1','di','caa','mines','ilia','pyl'].map(id=>BY[id].top);
 const curve=new THREE.CatmullRomCurve3(chain,false,'centripetal');
-S.add(new THREE.Mesh(new THREE.TubeGeometry(curve,200,.07,8,false),new THREE.MeshStandardMaterial({color:'#ff5c8a',emissive:'#ff5c8a',emissiveIntensity:.6})));
-const dot=new THREE.Mesh(new THREE.SphereGeometry(.18,16,12),new THREE.MeshBasicMaterial({color:'#ffffff'}));S.add(dot);
+S.add(new THREE.Mesh(new THREE.TubeGeometry(curve,200,.07,8,false),new THREE.MeshStandardMaterial({color:'#b7791f',emissive:'#b7791f',emissiveIntensity:.6})));
+const dot=new THREE.Mesh(new THREE.SphereGeometry(.18,16,12),new THREE.MeshBasicMaterial({color:'#14161a'}));S.add(dot);
 
 // caméra orbitale
 const T=new THREE.Vector3(.5,1.2,0),Tg=T.clone();let th0=-.3,th=-.3,ph=.92,r=30,rg=30,r0=30,auto=!reduce;
